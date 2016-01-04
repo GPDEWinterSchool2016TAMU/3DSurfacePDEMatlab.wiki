@@ -34,9 +34,10 @@ Using the iso2mesh for mesh generation with constraint: ( |T| <= h^3 )  ( bulk_m
 
 Using the uniform mesh generator ( uniform_bulk_mesh.m )
 <pre>
-   h    l2_error  rate
-0.25000  0.7602    -- 
-0.12500  0.2619   1.54
-0.06250  0.07536  1.80
-0.03125  0.01967  1.94
+    h      l2_error   rate 
+5.000e-01  1.701e-00   -
+2.500e-01  7.602e-01  1.16
+1.250e-01  2.619e-01  1.54
+6.250e-02  7.536e-02  1.80
+3.125e-02  1.967e-02  1.94
 </pre>
