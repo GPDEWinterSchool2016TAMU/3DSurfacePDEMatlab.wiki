@@ -19,7 +19,16 @@ anything else?
 
 
 ## Convergence Rates for Parametric Torus Algorithm
-TODO: add rates here
+
+<pre>
+ n    error   rate
+  8 5.494e-01 0.00
+ 16 2.227e-01 1.30
+ 32 6.695e-02 1.73
+ 64 1.753e-02 1.93
+128 4.435e-03 1.98
+256 1.112e-03 2.00
+</pre>
 
 ## Convergence Rates for Implicit Torus Algorithm
 
