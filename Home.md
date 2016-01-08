@@ -28,6 +28,7 @@ anything else?
  64 1.441e-02 1.94
 128 3.644e-03 1.98
 256 9.134e-04 2.00
+512 2.285e-04 2.00
 </pre>
 
 ## Convergence Rates for Implicit Torus Algorithm
