@@ -21,7 +21,7 @@ anything else?
 ## Convergence Rates for Parametric Torus Algorithm
 
 <pre>
- n    error   rate
+ n  l2_error  rate
   8 4.775e-01 0.00
  16 1.849e-01 1.37
  32 5.516e-02 1.75
